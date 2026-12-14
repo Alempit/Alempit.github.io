@@ -1,24 +1,31 @@
-# Computer Science ePortfolio
+# CS 499 Computer Science ePortfolio
 
-Welcome to my Computer Science ePortfolio. This portfolio was created as part of my Bachelor of Science in Computer Science program at Southern New Hampshire University.
+Welcome to my Computer Science Capstone ePortfolio. This portfolio demonstrates the skills and knowledge I have developed throughout my Computer Science program at Southern New Hampshire University.
 
-## About Me
+My capstone project focuses on enhancing a Client Management Application originally developed in C++. The project demonstrates improvements in software design and engineering, algorithms and data structures, and database development.
 
-I am a computer science student interested in software development, healthcare technology, and data analytics. Throughout my degree program, I have developed skills in programming, software engineering, database management, algorithms, and secure coding.
+## Capstone Milestones
 
-## Capstone Project
+The following folders contain my milestone assignments and supporting documents.
 
-My capstone project focuses on enhancing a C++ Client Management Application. I improved the original application by strengthening its software design, implementing data structures and algorithms, and integrating a SQLite database.
+- [Milestone One: Informal Code Review](milestones/Milestone-One/)
+- [Milestone Two: Software Design and Engineering](milestones/Milestone-Two/)
+- [Milestone Three: Algorithms and Data Structures](milestones/Milestone-Three/)
+- [Milestone Four: Databases](milestones/Milestone-Four/)
 
-## Portfolio Contents
+## Source Code
 
-- **Professional Self-Assessment:** My reflection on the skills and knowledge I developed throughout my degree program.
-- **Software Design and Engineering:** Improvements to the application's structure and organization.
-- **Algorithms and Data Structures:** Implementation of customer data management and search functionality.
-- **Databases:** Integration of SQLite for persistent customer information.
-- **Source Code:** Original and enhanced versions of my application.
-- **Milestone Submissions:** Documentation and code review from my capstone project.
+The following folders contain the original and enhanced versions of my Client Management Application.
 
-## Professional Goals
+- [Original Client Management Application](source-code/Original/)
+- [Enhanced Client Management Application](source-code/Enhanced/)
 
-My goal is to pursue a career in software development, particularly in healthcare technology and clinical software. I am interested in developing applications that support healthcare professionals and improve the management of information.
+## Project Overview
+
+The original application had limited functionality and relied on fixed variables to manage customer information. Through my enhancements, I improved the organization of the application, introduced more flexible data structures, and integrated an SQLite database to store and manage customer records.
+
+These improvements demonstrate my ability to apply computer science concepts to an existing project and develop more organized, maintainable, and functional software.
+
+## About This Portfolio
+
+This ePortfolio showcases my growth as a computer science student and my ability to apply programming, problem-solving, database management, and software development skills to a practical project.
