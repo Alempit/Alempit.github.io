@@ -14,7 +14,7 @@ This section reflects on my growth throughout the Computer Science program, the 
 
 The informal code review explains the original application's functionality, identifies areas for improvement, and discusses my plans for the capstone enhancements.
 
-[Watch My Informal Code Review](https://youtu.be/WbqGW4YmdA0)
+[Watch My Code Review](https://youtu.be/WbqGW4YmdA0)
 
 ## Capstone Milestones
 
